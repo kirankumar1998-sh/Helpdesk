@@ -5,6 +5,9 @@ A ticket tracker built with React, TypeScript and Tailwind CSS.
 ## Features
 
 - Create, edit and delete tickets, with a confirmation before deleting
+
+
+
 - Search by title or requester
 - Filter by status: Open, In progress or Closed
 - Ticket counts for each status
